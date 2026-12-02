@@ -7,8 +7,8 @@
         default_layer {
             display-name = "Default";
             bindings = <
-                &kp LC(S)       &kp LA(F4)
-                &kp LC(LS(S))   &kp LA(N)
+                &kp LC(LS(S))   &kp LA(F4)
+                &kp LC(S)       &kp LA(N)
                 &bt BT_NXT
             >;
         };
